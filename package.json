@@ -1,0 +1,14 @@
+{
+  "name": "repturn",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Find full reps in an angle sequence, suppress jitter and reset on tracking gaps.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-include=index.mjs --test-coverage-lines=100 --test-coverage-functions=100 --test-coverage-branches=100 test.mjs",
+    "example": "node example.mjs"
+  }
+}
